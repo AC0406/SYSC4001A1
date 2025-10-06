@@ -1,0 +1,18 @@
+0, 1, switch to kernel mode
+1, 10, context saved
+11, 1, find vector 5
+12, 1, load address 0X048B into PC
+13, 211, ISR for device 5
+224, 10, context restored
+234, 1, IRET
+235, 20, CPU burst
+255, 15, CPU burst
+270, 0, END_IO complete for device 5
+270, 1, switch to kernel mode
+271, 10, context saved
+281, 1, find vector 17
+282, 1, load address 0X05B3 into PC
+283, 235, ISR for device 17
+518, 10, context restored
+528, 1, IRET
+529, 0, END_IO complete for device 17

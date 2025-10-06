@@ -1,0 +1,301 @@
+0, 51, CPU burst
+51, 1, switch to kernel mode
+52, 10, context saved
+62, 1, find vector 14
+63, 1, load address 0X0165 into PC
+64, 456, ISR for device 14
+520, 10, context restored
+530, 1, IRET
+531, 39, CPU burst
+570, 0, END_IO complete for device 14
+570, 72, CPU burst
+642, 1, switch to kernel mode
+643, 10, context saved
+653, 1, find vector 19
+654, 1, load address 0X0765 into PC
+655, 652, ISR for device 19
+1307, 10, context restored
+1317, 1, IRET
+1318, 28, CPU burst
+1346, 0, END_IO complete for device 19
+1346, 32, CPU burst
+1378, 1, switch to kernel mode
+1379, 10, context saved
+1389, 1, find vector 7
+1390, 1, load address 0X00BD into PC
+1391, 152, ISR for device 7
+1543, 10, context restored
+1553, 1, IRET
+1554, 25, CPU burst
+1579, 0, END_IO complete for device 7
+1579, 11, CPU burst
+1590, 1, switch to kernel mode
+1591, 10, context saved
+1601, 1, find vector 16
+1602, 1, load address 0X02DF into PC
+1603, 956, ISR for device 16
+2559, 10, context restored
+2569, 1, IRET
+2570, 54, CPU burst
+2624, 0, END_IO complete for device 16
+2624, 96, CPU burst
+2720, 1, switch to kernel mode
+2721, 10, context saved
+2731, 1, find vector 8
+2732, 1, load address 0X06EF into PC
+2733, 1000, ISR for device 8
+3733, 10, context restored
+3743, 1, IRET
+3744, 54, CPU burst
+3798, 0, END_IO complete for device 8
+3798, 77, CPU burst
+3875, 1, switch to kernel mode
+3876, 10, context saved
+3886, 1, find vector 11
+3887, 1, load address 0X01F8 into PC
+3888, 523, ISR for device 11
+4411, 10, context restored
+4421, 1, IRET
+4422, 33, CPU burst
+4455, 0, END_IO complete for device 11
+4455, 60, CPU burst
+4515, 1, switch to kernel mode
+4516, 10, context saved
+4526, 1, find vector 16
+4527, 1, load address 0X02DF into PC
+4528, 956, ISR for device 16
+5484, 10, context restored
+5494, 1, IRET
+5495, 21, CPU burst
+5516, 0, END_IO complete for device 16
+5516, 19, CPU burst
+5535, 1, switch to kernel mode
+5536, 10, context saved
+5546, 1, find vector 2
+5547, 1, load address 0X0695 into PC
+5548, 150, ISR for device 2
+5698, 10, context restored
+5708, 1, IRET
+5709, 26, CPU burst
+5735, 0, END_IO complete for device 2
+5735, 38, CPU burst
+5773, 1, switch to kernel mode
+5774, 10, context saved
+5784, 1, find vector 16
+5785, 1, load address 0X02DF into PC
+5786, 956, ISR for device 16
+6742, 10, context restored
+6752, 1, IRET
+6753, 28, CPU burst
+6781, 0, END_IO complete for device 16
+6781, 65, CPU burst
+6846, 1, switch to kernel mode
+6847, 10, context saved
+6857, 1, find vector 16
+6858, 1, load address 0X02DF into PC
+6859, 956, ISR for device 16
+7815, 10, context restored
+7825, 1, IRET
+7826, 88, CPU burst
+7914, 0, END_IO complete for device 16
+7914, 100, CPU burst
+8014, 1, switch to kernel mode
+8015, 10, context saved
+8025, 1, find vector 17
+8026, 1, load address 0X05B3 into PC
+8027, 235, ISR for device 17
+8262, 10, context restored
+8272, 1, IRET
+8273, 28, CPU burst
+8301, 0, END_IO complete for device 17
+8301, 25, CPU burst
+8326, 1, switch to kernel mode
+8327, 10, context saved
+8337, 1, find vector 1
+8338, 1, load address 0X029C into PC
+8339, 100, ISR for device 1
+8439, 10, context restored
+8449, 1, IRET
+8450, 21, CPU burst
+8471, 0, END_IO complete for device 1
+8471, 25, CPU burst
+8496, 1, switch to kernel mode
+8497, 10, context saved
+8507, 1, find vector 19
+8508, 1, load address 0X0765 into PC
+8509, 652, ISR for device 19
+9161, 10, context restored
+9171, 1, IRET
+9172, 34, CPU burst
+9206, 0, END_IO complete for device 19
+9206, 34, CPU burst
+9240, 1, switch to kernel mode
+9241, 10, context saved
+9251, 1, find vector 8
+9252, 1, load address 0X06EF into PC
+9253, 1000, ISR for device 8
+10253, 10, context restored
+10263, 1, IRET
+10264, 59, CPU burst
+10323, 0, END_IO complete for device 8
+10323, 44, CPU burst
+10367, 1, switch to kernel mode
+10368, 10, context saved
+10378, 1, find vector 15
+10379, 1, load address 0X0584 into PC
+10380, 68, ISR for device 15
+10448, 10, context restored
+10458, 1, IRET
+10459, 51, CPU burst
+10510, 0, END_IO complete for device 15
+10510, 87, CPU burst
+10597, 1, switch to kernel mode
+10598, 10, context saved
+10608, 1, find vector 11
+10609, 1, load address 0X01F8 into PC
+10610, 523, ISR for device 11
+11133, 10, context restored
+11143, 1, IRET
+11144, 65, CPU burst
+11209, 0, END_IO complete for device 11
+11209, 48, CPU burst
+11257, 1, switch to kernel mode
+11258, 10, context saved
+11268, 1, find vector 16
+11269, 1, load address 0X02DF into PC
+11270, 956, ISR for device 16
+12226, 10, context restored
+12236, 1, IRET
+12237, 51, CPU burst
+12288, 0, END_IO complete for device 16
+12288, 37, CPU burst
+12325, 1, switch to kernel mode
+12326, 10, context saved
+12336, 1, find vector 1
+12337, 1, load address 0X029C into PC
+12338, 100, ISR for device 1
+12438, 10, context restored
+12448, 1, IRET
+12449, 18, CPU burst
+12467, 0, END_IO complete for device 1
+12467, 11, CPU burst
+12478, 1, switch to kernel mode
+12479, 10, context saved
+12489, 1, find vector 2
+12490, 1, load address 0X0695 into PC
+12491, 150, ISR for device 2
+12641, 10, context restored
+12651, 1, IRET
+12652, 46, CPU burst
+12698, 0, END_IO complete for device 2
+12698, 33, CPU burst
+12731, 1, switch to kernel mode
+12732, 10, context saved
+12742, 1, find vector 12
+12743, 1, load address 0X03B9 into PC
+12744, 145, ISR for device 12
+12889, 10, context restored
+12899, 1, IRET
+12900, 75, CPU burst
+12975, 0, END_IO complete for device 12
+12975, 88, CPU burst
+13063, 1, switch to kernel mode
+13064, 10, context saved
+13074, 1, find vector 18
+13075, 1, load address 0X060A into PC
+13076, 123, ISR for device 18
+13199, 10, context restored
+13209, 1, IRET
+13210, 29, CPU burst
+13239, 0, END_IO complete for device 18
+13239, 28, CPU burst
+13267, 1, switch to kernel mode
+13268, 10, context saved
+13278, 1, find vector 1
+13279, 1, load address 0X029C into PC
+13280, 100, ISR for device 1
+13380, 10, context restored
+13390, 1, IRET
+13391, 69, CPU burst
+13460, 0, END_IO complete for device 1
+13460, 48, CPU burst
+13508, 1, switch to kernel mode
+13509, 10, context saved
+13519, 1, find vector 4
+13520, 1, load address 0X0292 into PC
+13521, 250, ISR for device 4
+13771, 10, context restored
+13781, 1, IRET
+13782, 36, CPU burst
+13818, 0, END_IO complete for device 4
+13818, 99, CPU burst
+13917, 1, switch to kernel mode
+13918, 10, context saved
+13928, 1, find vector 18
+13929, 1, load address 0X060A into PC
+13930, 123, ISR for device 18
+14053, 10, context restored
+14063, 1, IRET
+14064, 56, CPU burst
+14120, 0, END_IO complete for device 18
+14120, 61, CPU burst
+14181, 1, switch to kernel mode
+14182, 10, context saved
+14192, 1, find vector 16
+14193, 1, load address 0X02DF into PC
+14194, 956, ISR for device 16
+15150, 10, context restored
+15160, 1, IRET
+15161, 35, CPU burst
+15196, 0, END_IO complete for device 16
+15196, 54, CPU burst
+15250, 1, switch to kernel mode
+15251, 10, context saved
+15261, 1, find vector 10
+15262, 1, load address 0X07B0 into PC
+15263, 564, ISR for device 10
+15827, 10, context restored
+15837, 1, IRET
+15838, 83, CPU burst
+15921, 0, END_IO complete for device 10
+15921, 51, CPU burst
+15972, 1, switch to kernel mode
+15973, 10, context saved
+15983, 1, find vector 11
+15984, 1, load address 0X01F8 into PC
+15985, 523, ISR for device 11
+16508, 10, context restored
+16518, 1, IRET
+16519, 85, CPU burst
+16604, 0, END_IO complete for device 11
+16604, 48, CPU burst
+16652, 1, switch to kernel mode
+16653, 10, context saved
+16663, 1, find vector 6
+16664, 1, load address 0X0639 into PC
+16665, 265, ISR for device 6
+16930, 10, context restored
+16940, 1, IRET
+16941, 58, CPU burst
+16999, 0, END_IO complete for device 6
+16999, 21, CPU burst
+17020, 1, switch to kernel mode
+17021, 10, context saved
+17031, 1, find vector 5
+17032, 1, load address 0X048B into PC
+17033, 211, ISR for device 5
+17244, 10, context restored
+17254, 1, IRET
+17255, 62, CPU burst
+17317, 0, END_IO complete for device 5
+17317, 41, CPU burst
+17358, 1, switch to kernel mode
+17359, 10, context saved
+17369, 1, find vector 4
+17370, 1, load address 0X0292 into PC
+17371, 250, ISR for device 4
+17621, 10, context restored
+17631, 1, IRET
+17632, 48, CPU burst
+17680, 0, END_IO complete for device 4
+17680, 63, CPU burst
